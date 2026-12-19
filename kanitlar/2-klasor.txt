@@ -1,0 +1,2 @@
+drwxrwxr-x 2 bedirhan kulup 4096 Dec 19 13:18 /srv/kulup
+kulup:x:1001:bedirhan

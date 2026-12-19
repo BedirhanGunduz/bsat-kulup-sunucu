@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 bedirhan bedirhan 463 Dec 19 14:02 kulup-2026-12-19.tar.gz
+srv/kulup/
+srv/kulup/index.html
